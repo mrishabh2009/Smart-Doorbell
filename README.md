@@ -48,7 +48,7 @@ The circuit was designed and tested in **Tinkercad Circuits**. The Serial Monito
 
 ## Images
 
-The repository includes screenshots of the circuit, code, and simulation. Open the image files in the repository to view them.
+The repository includes screenshots of the circuit and simulation, along with an updated combined circuit-and-code screenshot: [CODE & CIRCUIT.png](CODE%20%26%20CIRCUIT.png). The updated screenshot shows the visitor counter output in the Serial Monitor.
 
 ## Tools Used
 
